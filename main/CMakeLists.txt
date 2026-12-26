@@ -1,0 +1,27 @@
+idf_component_register(
+    SRCS
+        "api.cpp"
+        "clock.cpp"
+        "display.cpp"
+        "layout.cpp"
+        "main.cpp"
+        "mqtt.cpp"
+        "pattern.cpp"
+        "renderer.cpp"
+        "settings.cpp"
+        "wifi.cpp"
+    INCLUDE_DIRS "."
+    PRIV_REQUIRES
+        driver
+        esp-tls
+        esp_event
+        esp_http_client
+        esp_netif
+        esp_timer
+        esp_wifi
+        json
+        lua
+        mbedtls
+        mqtt
+        nvs_flash
+)
