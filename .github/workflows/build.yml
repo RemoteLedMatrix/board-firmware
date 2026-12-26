@@ -20,6 +20,7 @@ jobs:
 
       - name: Test
         run: |
+          . "$IDF_PATH/export.sh"
           cmake -S test -B /tmp/test
           cmake --build /tmp/test
           /tmp/test/tests
