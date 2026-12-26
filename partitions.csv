@@ -1,0 +1,2 @@
+factory, app,  factory, 0x10000,  0x200000
+nvs,     data, nvs,     0x210000, 0x6000
